@@ -1,29 +1,18 @@
-const express = require("express");
+// const express = require("express");
 const morgan = require("morgan");
+const express = require('express');
+const cors = require('cors');
 
-const cors = require("cors");
-
-// import router into app.js  handle
-
-const productRoutes = require("./routes/productRoute");
-
-const { testConnection } = require("./config/db");
-
-const { pool } = require("./config/db");
 
 const app = express();
+app.use(morgan("dev"));
 
 app.use(cors());
-app.use(morgan("dev"));
 app.use(express.json());
-/*
-  test db method connection 
-*/
-testConnection();
 
-const port = 3000;
+const productRoutes = require('./routes/productRoutes');
+app.use('/products', productRoutes);
 
-app.use('/product', productRoutes);
-app.listen(port, () => {
-  console.log("Server running on port 3000");
+app.listen(3000, () => {
+    console.log('Server running on http://localhost:3000');
 });
