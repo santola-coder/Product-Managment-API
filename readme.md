@@ -55,8 +55,8 @@ project/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/your-username/product-crud-api.git
-cd product-crud-api
+git clone https://github.com/santola-coder/Product-Managment-API
+cd Product-Mangement-API
 
 ```
 
@@ -219,6 +219,6 @@ Route → Controller → Service → Model → Database
 # 👨‍💻 Author
 
 Your Name
-GitHub: https://github.com/your-username
+GitHub: https://github.com/santola-code
 
 ---
