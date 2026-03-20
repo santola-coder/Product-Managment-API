@@ -219,6 +219,6 @@ Route → Controller → Service → Model → Database
 # 👨‍💻 Author
 
 Your Name
-GitHub: https://github.com/santola-code
+GitHub: https://github.com/santola-coder
 
 ---
